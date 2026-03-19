@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <title>Viewer</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page page-viewer">
+  <div class="noise-layer" aria-hidden="true"></div>
+  <div class="bg-blur bg-blur-viewer" aria-hidden="true"></div>
+  <div class="light-leak light-leak-viewer" aria-hidden="true"></div>
+
+  <div id="cursorDot" class="cursor-dot" aria-hidden="true"></div>
+
+  <header class="viewer-topbar">
+    <a class="icon-btn" href="index.html" aria-label="Back to home">
+    <img src="assets/icons/arrow-left.svg" alt="" />
+    </a>
+
+    <div class="viewer-title-wrap">
+      <p class="viewer-kicker" id="viewerKicker">Collection</p>
+      <h1 class="viewer-title" id="viewerTitle">PDF Viewer</h1>
+    </div>
+
+    <button class="icon-btn icon-btn-hidden" type="button" aria-hidden="true" tabindex="-1">
+      <img src="assets/icons/close.svg" alt="" />
+    </button>
+  </header>
+
+  <main class="viewer-shell">
+    <div class="viewer-frame">
+      <div class="loader" id="loader" aria-hidden="true">
+        <img src="assets/images/loader.svg" alt="" />
+      </div>
+
+      <iframe
+        id="pdfFrame"
+        title="Poem collection PDF"
+        class="pdf-frame"
+        src="about:blank"
+      ></iframe>
+    </div>
+  </main>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <title>Collection Detail</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page page-detail">
+  <div class="noise-layer" aria-hidden="true"></div>
+  <div class="bg-blur bg-blur-detail" aria-hidden="true"></div>
+  <div class="light-leak light-leak-detail" aria-hidden="true"></div>
+
+  <div id="cursorDot" class="cursor-dot" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="icon-btn" href="index.html" aria-label="Go back to home">
+      <img src="assets/icons/arrow-left.svg" alt="" />
+    </a>
+
+    <button class="icon-btn icon-btn-hidden" type="button" aria-hidden="true" tabindex="-1">
+      <img src="assets/icons/close.svg" alt="" />
+    </button>
+  </header>
+
+  <main class="detail-shell">
+    <section class="detail-hero">
+      <p class="eyebrow" id="collectionLabel">Collection</p>
+      <h1 class="detail-title" id="collectionTitle">Loading...</h1>
+      <p class="detail-description" id="collectionDescription">
+        Loading the collection details.
+      </p>
+
+      <div class="detail-actions">
+        <a
+          class="primary-btn"
+          id="readButton"
+          href="viewer.html?id=1&file=poem-collection-1.pdf"
+        >
+          Read Collection
+        </a>
+      </div>
+    </section>
+
+    <section class="comment-panel" aria-label="Criticism comments">
+      <div class="panel-head">
+        <h2 class="panel-title">Comments</h2>
+        <p class="panel-subtitle">
+          Be clear and criticize openly.
+        </p>
+      </div>
+
+      <div class="comment-form">
+        <input
+          id="nameInput"
+          class="text-input"
+          type="text"
+          maxlength="40"
+          placeholder="Your name"
+          autocomplete="name"
+        />
+
+        <textarea
+          id="commentInput"
+          class="text-area"
+          maxlength="300"
+          placeholder="Say if it is good or bad and why?"
+        ></textarea>
+
+        <button class="primary-btn primary-btn-dark" type="button" id="postCommentBtn">
+          Post Comment
+        </button>
+      </div>
+
+      <div id="commentList" class="comment-list" aria-live="polite"></div>
+    </section>
+  </main>
+
+<input id="nameInput" ... />
+<textarea id="commentInput" ...></textarea>
+<button id="postCommentBtn" type="button">Post Comment</button>
+<div id="commentList"></div>
+
+<script src="js/script.js" defer></script>
+<script type="module" src="js/comments.js"></script>
+</html>
